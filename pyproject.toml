@@ -1,7 +1,7 @@
 [project]
-name = "stocks"
-version = "0.1.0"
-description = "Add your description here"
+name = "market-analyzer"
+version = "0.2.0"
+description = "Interactive market analysis dashboard with regime-aware technical scoring, risk management, and unified strategy backtesting."
 readme = "README.md"
 requires-python = ">=3.12"
 dependencies = [
@@ -11,3 +11,21 @@ dependencies = [
     "streamlit>=1.52.2",
     "yfinance>=1.0",
 ]
+
+[dependency-groups]
+dev = [
+    "pytest>=8.3.0",
+    "ruff>=0.8.0",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+
+[tool.ruff]
+line-length = 120
+target-version = "py312"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B"]
+ignore = ["E501"]

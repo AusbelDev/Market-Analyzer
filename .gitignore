@@ -8,3 +8,10 @@ wheels/
 
 # Virtual environments
 .venv
+
+# Testing & linting caches
+.pytest_cache/
+.ruff_cache/
+
+# Local user watchlist overrides
+watchlist.json
